@@ -6,5 +6,5 @@ Segunda reunión definir Historias de usuarios y Tareas a realizar en el proyect
 Tercera reunión: terminamos de organizar tareas pendientes y prepararnos para el cierre del sprint 0. 
 
 # Mapa del Sitio
-![](https://ibb.co/3svJ3J4)
+![]([urhttps://i.ibb.co/YWXrCrP/Whats-App-Image-2022-10-01-at-00-06-52.jpg)
 [Mapa Sitio We Fix](https://app.moqups.com/56wZJKM5xAzHkEYiLn241bNudDKazvuO/view/page/aa9df7b72)
