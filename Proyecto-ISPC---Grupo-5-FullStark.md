@@ -8,3 +8,10 @@ Tercera reunión: terminamos de organizar tareas pendientes y prepararnos para e
 # Mapa del Sitio
 ![](https://i.ibb.co/YWXrCrP/Whats-App-Image-2022-10-01-at-00-06-52.jpg)
 [Mapa Sitio We Fix](https://app.moqups.com/56wZJKM5xAzHkEYiLn241bNudDKazvuO/view/page/aa9df7b72)
+
+# Primer idea del sitio
+[FixIT](https://www.figma.com/file/mSi7Ow4UQDd5uMVeCkE5RP/FixIT)
+
+# Diseño de páginas en FIGMA
+[Scrum Project ISPC](https://www.figma.com/file/xcWXWJJOLbPVByZgJkm1sB/Scrum-Project-ISPC?node-id=0%3A1)
+
