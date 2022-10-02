@@ -16,5 +16,5 @@ Tercera reunión: terminamos de organizar tareas pendientes y prepararnos para e
 [Scrum Project ISPC](https://www.figma.com/file/xcWXWJJOLbPVByZgJkm1sB/Scrum-Project-ISPC?node-id=0%3A1)
 
 # Ideas para logos del sitio
-![Ideas para logos del sitio](https://drive.google.com/file/d/1Ea43q1Pt-a8GC23v8QtMKMdpfTg8_-G2/view?usp=sharing)
+![Primeras ideas para logos del sitio](https://github.com/Morgwens/Proyecto-ISPC/blob/main/LOGOS%20WE%20FIX.jpg)
 
