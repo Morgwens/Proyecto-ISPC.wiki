@@ -1,1 +1,0 @@
-[Scrum Project ISPC](https://www.figma.com/file/xcWXWJJOLbPVByZgJkm1sB/Scrum-Project-ISPC?node-id=0%3A1)
