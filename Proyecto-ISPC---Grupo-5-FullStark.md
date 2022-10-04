@@ -18,3 +18,6 @@ Tercera reunión: terminamos de organizar tareas pendientes y prepararnos para e
 # Ideas para logos del sitio
 ![Primeras ideas para logos del sitio](https://github.com/Morgwens/Proyecto-ISPC/blob/main/LOGOS%20WE%20FIX.jpg)
 
+# Reunión 3/10: cierre del Sprint 0 e inicio del Sprint 1
+En esta reunión se realizó el cierre oficial del sprint 0 con una retrospectiva. Además empezamos el Sprint 1 dividiendo al grupo en dos subgrupos, Frontend y Backend, a partir de los cuales empezaremos a trabajar en la app. 
+
