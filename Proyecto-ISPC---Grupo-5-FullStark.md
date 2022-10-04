@@ -13,7 +13,7 @@ Tercera reunión: terminamos de organizar tareas pendientes y prepararnos para e
 [FixIT](https://www.figma.com/file/mSi7Ow4UQDd5uMVeCkE5RP/FixIT)
 
 # Diseño de páginas en FIGMA
-[Scrum Project ISPC](https://www.figma.com/file/xcWXWJJOLbPVByZgJkm1sB/Scrum-Project-ISPC?node-id=0%3A1)
+[We Fix - Figma](https://www.figma.com/file/SXgIcQgMc1SvSmXg0lfbIr/We-Fix?node-id=0%3A1)
 
 # Ideas para logos del sitio
 ![Primeras ideas para logos del sitio](https://github.com/Morgwens/Proyecto-ISPC/blob/main/LOGOS%20WE%20FIX.jpg)
