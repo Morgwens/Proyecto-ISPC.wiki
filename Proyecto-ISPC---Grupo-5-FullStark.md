@@ -20,4 +20,8 @@ Tercera reunión: terminamos de organizar tareas pendientes y prepararnos para e
 
 # Reunión 3/10: cierre del Sprint 0 e inicio del Sprint 1
 En esta reunión se realizó el cierre oficial del sprint 0 con una retrospectiva. Además empezamos el Sprint 1 dividiendo al grupo en dos subgrupos, Frontend y Backend, a partir de los cuales empezaremos a trabajar en la app. 
+![](https://i.ibb.co/Rpywf73/meet-octubre.jpg)
+
+Asignación de Integrantes a grupos de Frontend o Backend:
+![](https://i.ibb.co/c3Qs23Z/ruleta.jpg)
 
