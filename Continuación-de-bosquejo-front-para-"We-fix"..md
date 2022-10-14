@@ -1,1 +1,0 @@
-[Proy. WE FIX](https://www.figma.com/file/5RKsPE5CDvdLcvT3p4FQgS/Untitled?node-id=3%3A2)
