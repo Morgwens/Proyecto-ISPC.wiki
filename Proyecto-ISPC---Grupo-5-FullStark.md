@@ -25,3 +25,6 @@ En esta reunión se realizó el cierre oficial del sprint 0 con una retrospectiv
 Asignación de Integrantes a grupos de Frontend o Backend:
 ![](https://i.ibb.co/Rpywf73/meet-octubre.jpg)
 
+# Propuesta de diseño de la página Index realizada en Figma
+![Index](https://user-images.githubusercontent.com/70725223/195951650-adca04f6-ee86-4938-91b7-fbdb062467d9.png)
+![Registro](https://user-images.githubusercontent.com/70725223/195951654-9cb6ab8c-250d-465b-b866-6b12409faf9f.png)
