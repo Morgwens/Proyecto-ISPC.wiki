@@ -28,3 +28,6 @@ Asignación de Integrantes a grupos de Frontend o Backend:
 # Propuesta de diseño de la página Index realizada en Figma
 ![Index](https://user-images.githubusercontent.com/70725223/195951650-adca04f6-ee86-4938-91b7-fbdb062467d9.png)
 ![Registro](https://user-images.githubusercontent.com/70725223/195951654-9cb6ab8c-250d-465b-b866-6b12409faf9f.png)
+
+# Continuacion de bosquejo front para We Fix.
+https://www.figma.com/file/5RKsPE5CDvdLcvT3p4FQgS/Untitled?node-id=0%3A1
