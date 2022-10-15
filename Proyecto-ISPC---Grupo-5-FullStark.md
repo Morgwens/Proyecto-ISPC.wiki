@@ -31,3 +31,6 @@ Asignación de Integrantes a grupos de Frontend o Backend:
 
 # Continuacion de bosquejo front para We Fix.
 https://www.figma.com/file/5RKsPE5CDvdLcvT3p4FQgS/Untitled?node-id=0%3A1
+
+# Reunión 14/10: Sprint 1
+Puesta en común de grupos Front y Back, organización y división de tareas pendientes para culminar con el sprint 1. 
