@@ -1,1 +1,0 @@
-[Retrospectiva](https://ideaboardz.com/for/Retrospectiva%20Sprint%201/4685413)
