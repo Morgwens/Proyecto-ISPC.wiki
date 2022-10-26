@@ -43,7 +43,9 @@ Realizamos la retrospectiva correspondiente al cierre del Sprint 1 y planificaci
 
 # Reunión 25/10: revisión de tareas asignadas para el Sprint 2: 
 Realizamos la reunión con la finalidad de terminar de asignar tareas a cada equipo (frontend y backend)
+
 ![Reunión 25/10](https://prnt.sc/Mu6rep-EPwaK) 
+https://prnt.sc/Mu6rep-EPwaK
 
 
 
