@@ -40,3 +40,8 @@ Puesta en común de grupos Front y Back, organización y división de tareas pen
 Realizamos la retrospectiva correspondiente al cierre del Sprint 1 y planificación de tareas para dar inicio al segundo Sprint. 
 ![image](https://user-images.githubusercontent.com/95719903/196320719-d3fef1f8-9720-4f6f-b646-78790226d98e.png)
 
+
+# Reunión 25/10: revisión de tareas asignadas para el Sprint 2: 
+Realizamos la reunión con la finalidad de terminar de asignar tareas a cada subequipo. 
+![Reunión 25/10](![image](https://user-images.githubusercontent.com/95719903/197918842-095cabe3-0936-43b7-970a-24a819f41135.png))
+
