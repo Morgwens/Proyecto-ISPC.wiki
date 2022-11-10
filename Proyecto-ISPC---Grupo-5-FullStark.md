@@ -1,7 +1,6 @@
 # Reunión 19/09
 Segunda reunión definir Historias de usuarios y Tareas a realizar en el proyecto.
 
-
 # Reunión 29/09
 Tercera reunión: terminamos de organizar tareas pendientes y prepararnos para el cierre del sprint 0. 
 
@@ -35,17 +34,25 @@ https://www.figma.com/file/5RKsPE5CDvdLcvT3p4FQgS/Untitled?node-id=0%3A1
 # Reunión 14/10: Sprint 1
 Puesta en común de grupos Front y Back, organización y división de tareas pendientes para culminar con el sprint 1. 
 
-
 # Reunión 17/10: cierre del Sprint 1 e inicio del Sprint 2:
 Realizamos la retrospectiva correspondiente al cierre del Sprint 1 y planificación de tareas para dar inicio al segundo Sprint. 
 ![image](https://user-images.githubusercontent.com/95719903/196320719-d3fef1f8-9720-4f6f-b646-78790226d98e.png)
-
 
 # Reunión 25/10: revisión de tareas asignadas para el Sprint 2: 
 Realizamos la reunión con la finalidad de terminar de asignar tareas a cada equipo (frontend y backend)
 
 ![Reunión 25/10](https://prnt.sc/Mu6rep-EPwaK) 
 https://prnt.sc/Mu6rep-EPwaK
+
+# Reunión 07/11: revisión de avances y tareas asignadas para el Sprint 2: 
+Realizamos la reunión con la finalidad de revisar los avances realizados a la fecha por cada equipo (frontend y backend)
+![11-07-22](https://user-images.githubusercontent.com/71905710/201121165-b5449a46-c638-4a6d-97e5-b2a8e511a432.JPG)
+
+# Reunión 22/11: revisión de avances del Sprint 2: 
+En esta reunión hicimos una puesta en común de los avances de cada uno y revisión de los ítems faltantes
+![22-11-03 cap1](https://user-images.githubusercontent.com/71905710/201122277-0a101919-acba-4656-ba2d-faba6e0d469d.JPG)
+
+
 
 
 
