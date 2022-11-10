@@ -45,11 +45,11 @@ Realizamos la reunión con la finalidad de terminar de asignar tareas a cada equ
 https://prnt.sc/Mu6rep-EPwaK
 
 # Reunión 07/11: revisión de avances y tareas asignadas para el Sprint 2: 
-Realizamos la reunión con la finalidad de revisar los avances realizados a la fecha por cada equipo (frontend y backend)
+Realizamos la reunión con la finalidad de revisar los avances realizados a la fecha por cada equipo (frontend y backend).
 ![11-07-22](https://user-images.githubusercontent.com/71905710/201121165-b5449a46-c638-4a6d-97e5-b2a8e511a432.JPG)
 
 # Reunión 22/11: revisión de avances del Sprint 2: 
-En esta reunión hicimos una puesta en común de los avances de cada uno y revisión de los ítems faltantes
+En esta reunión hicimos una puesta en común de los avances de cada uno y revisión de los ítems faltantes.
 ![22-11-03 cap1](https://user-images.githubusercontent.com/71905710/201122277-0a101919-acba-4656-ba2d-faba6e0d469d.JPG)
 
 
